@@ -62,6 +62,6 @@ Desarrollo e integro sistemas para un ISP de fibra óptica: módulos Odoo a medi
 ## 📊 GitHub Stats
 
 <p>
-  <img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api?username=jeanpx&show_icons=true&theme=github_dark&bg_color=0d1117&hide_border=true&locale=es" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=jeanpx&layout=compact&theme=github_dark&bg_color=0d1117&hide_border=true&locale=es" alt="Top langs" />
+  <img src="./profile-summary-card-output/github_dark/3-stats.svg" height="160" />
+  <img src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" height="160" />
 </p>
