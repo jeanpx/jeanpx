@@ -4,7 +4,7 @@
 
 Desarrollo e integro sistemas para un ISP de fibra óptica: módulos Odoo a medida, integraciones con plataformas externas y herramientas web que el equipo usa todos los días.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-jeanquin-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jeanquin)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-jeanquin-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jeanquin18)
 [![Email](https://img.shields.io/badge/Email-jeanquinhuaman15@gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:jeanquinhuaman15@gmail.com)
 ![Odoo Certified](https://img.shields.io/badge/Odoo-Certified-714B67?style=flat&logo=odoo&logoColor=white)
 
